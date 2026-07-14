@@ -13,7 +13,7 @@ The system is built around an 8-bit common bus (W-Bus) and integrates the follow
 * **Memory Address Register (MAR):** Processes and stores the current memory address (4 bits).
 * **RAM (16x8):** Combined memory space for instructions and data (simulated here using a ROM component).
 * **Instruction Register (IR):** Holds the instruction currently being decoded and separates the opcode from the operand.
-* **Microcode Controller:** The "brain" of the system. It generates the 16-bit control word necessary to activate drivers (Enable) and registers (Load) at each clock cycle.
+* **Microcode Controller:** The "brain" of the system. It generates the 16-bit control word (with the 4 Most Significant Bits grounded and unused) necessary to activate drivers (Enable) and registers (Load) at each clock cycle.
 * **ALU & Registers:** An Arithmetic Logic Unit (the attached `sumator_scazator_8b.dig` module) that executes operations using data from the **Accumulator (A)** and **B Register**.
 * **Output Register:** A register connected directly to an 8-LED interface to visualize the binary result of the processed operations.
 
